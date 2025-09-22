@@ -1,0 +1,331 @@
+body{
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+header{
+    height: 65px;
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+}
+
+.link-nombre {
+    color: inherit;        /* usa el mismo color que el h3 */
+    text-decoration: none; /* sin subrayado */
+}
+
+.link-nombre:hover {
+    text-decoration: underline; /* opcional: subrayado al pasar el mouse */
+}
+
+html {
+    scroll-behavior: smooth; /* hace que baje con efecto suave */
+}
+
+
+
+.logo-html {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 0;
+}
+
+.logo-html img {
+    width: 100%;          /* ocupa todo el ancho disponible */
+    height: 800px;        /* altura fija, podés ajustar (ej: 350px, 450px) */
+    object-fit: cover;    /* recorta para que llene el espacio */
+    display: block;
+    border-radius: 0;     /* si no querés esquinas redondeadas */
+}
+
+
+
+
+.foto-perfil{
+    border-radius: 300px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.seccion-presentacion {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    min-height: 60vh; /* en vez de 80vh */
+    background-color: #000000;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+.contenedor-presentacion{
+    margin-top: 5%;
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 40%;
+}
+.contenedor-foto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    background-color: #424242;
+}
+.contenedor-texto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    background-color: #F2F2F2;
+    color: #303030;
+    padding: 20px;
+}
+
+.seccion-sobre-mi{
+    background-color: #F2F2F2;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #303030;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+.aptitudes{
+    width: 40%;
+}
+.lista-tecnologias{
+    display: flex;
+    justify-content: center;
+    gap: 20px;         /* más separación entre imágenes */
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.icono-tecnologia{
+    max-width: 130px;  /* un poquito más grande */
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+}
+/* ------------------ PROYECTOS ------------------ */
+.proyectos {
+  background-color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.proyectos h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.contenedor-proyectos {
+  display: flex;
+  justify-content: center; /* centra el contenido */
+  align-items: stretch;
+  flex-wrap: wrap;         /* si agregás más proyectos, se acomodan en filas */
+  gap: 40px;               /* espacio entre tarjetas */
+}
+
+.tarjeta-proyecto {
+  flex: 0 1 350px;       /* ancho fijo para todas */
+  max-width: 350px;
+  min-width: 300px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-proyecto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.tarjeta-proyecto img {
+  width: 100%;
+  height: 200px;          /* alto fijo */
+  object-fit: cover;      /* recorta la imagen sin deformar */
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.tarjeta-proyecto h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.tarjeta-proyecto p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.tarjeta-proyecto a {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #303030;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.tarjeta-proyecto a:hover {
+  background: #555;
+}
+
+
+
+.tres{
+    background-color: #ffffff;
+    height: 10px;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+    color: #F2F2F2;
+}
+
+.card{
+    text-align: center;
+    width: 30%;
+    border: solid #F2F2F2 1px;
+    border-radius: 10px;
+    padding: 10px;
+}
+.card img{
+    width: 100%;
+}
+.card a, footer a {
+    color: white;
+}
+
+.red-social{
+    height: 60px;
+    background-color: #F2F2F2;
+    border-radius: 10px;
+}
+
+footer{
+    background-color: #1c1212;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    color: #ffffff;
+    height: 250px;
+}
+#contacto {
+    background-color: #000000;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #000000;
+    font-size: 1rem;
+    width: 100%;
+    resize: none;
+}
+
+.formulario-contacto textarea {
+    min-height: 120px;
+}
+
+.formulario-contacto button {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.formulario-contacto button:hover {
+    background: #a49494;
+}
+
+.menu {
+    margin-left: auto;
+    margin-right: 40px;
+    display: flex;
+    gap: 15px;
+}
+
+.boton {
+    background-color: #303030;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #555;
+}
+
+
+@media (max-width: 1000px) {
+    .contenedor-presentacion{
+        width: 90%;
+        height: 70%;
+        flex-direction: column;
+    }
+    .contenedor-foto{
+        width: 100%;
+        height: 50%;
+    }
+    .contenedor-texto{
+        width: 100%;
+        height: 50%;
+        align-items: flex-start;
+    }
+    .contenedor-habilidades{
+        width: auto;
+    }
+    .seccion-sobre-mi{
+        height: auto;
+        padding: 0 10px 10px 10px;
+
+    }
+    .seccion-extra{
+        height: auto;
+    }
+    
+    
+    .tarjeta{
+        width: 80%;
+        margin-top: 20px;
+    }
+    .red-social{
+        margin: 0 10px 0 10px;
+    }
+}
